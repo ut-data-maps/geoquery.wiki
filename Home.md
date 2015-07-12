@@ -1,3 +1,6 @@
+Food deserts are defined  as parts of the country vapid of fresh fruit, vegetables, and other healthful whole foods, usually found in impoverished areas. This is largely due to a lack of grocery stores, farmers’ markets, and healthy food providers.
+
+
 Starting notes:
 
 - map grocery stores using:
